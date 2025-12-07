@@ -1,0 +1,193 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Science Gothic', sans-serif;
+    line-height: 1.4;
+    font-weight: 400;
+    overflow: hidden;
+    background-color: antiquewhite;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+.jdsifi434{
+    padding: 2.4rem;
+    display: flex;
+    width: 100vw;
+    justify-content: center;
+}
+
+.isd{
+    border-bottom: 0.5rem solid black;
+    padding: 0rem 9.6rem;
+    padding-bottom: 2.4rem;
+}
+
+.sook3{
+    padding: 1.2rem;
+    font-family: 'Science Gothic', sans-serif;
+    width: 50rem;
+    border: none;
+    border: 0.2rem solid black;
+}
+
+.sook3:hover, .sook3:focus{
+    outline: 0.1rem solid #FFBF00;
+}
+
+.bg{
+    color: rgb(255, 33, 33);
+}
+
+.bag{
+    color: rgb(32, 202, 32);
+}
+
+.di32{
+    display: flex;
+    gap: 0.8rem;
+    font-size: 1.8rem;
+    padding: 1.2rem;
+    gap: 1.2rem;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    border: 0.2rem solid black;
+}
+
+.di3{
+    display: flex;
+    gap: 0.8rem;
+    font-size: 1.8rem;
+    padding: 1.2rem;
+    display: flex;
+    gap: 1.2rem;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    border: 0.2rem solid black;
+}
+
+.isi2{
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.difo423{
+    display: flex;
+    justify-content: center;
+    gap: 3.6rem;
+}
+
+.si32i3orj{
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    justify-content: space-between;
+    padding: 2.4rem 4.8rem;
+}
+
+.sd{
+    font-size: 1.8rem;
+}
+
+.oi2j{
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    justify-content: space-between;
+    padding: 0rem 4.8rem;
+    width: fit-content;
+}
+
+.sdii32{
+    width: 20rem;
+}
+
+.notfound{
+    color: white;
+    background-color: red;
+    padding: 1.2rem;
+    font-size: 1.4rem;
+    width: fit-content;
+    position: absolute;
+    bottom: 1rem;
+    display: none;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.oi2j p{
+    width: 20rem;
+    font-size: 1.4rem;
+}
+
+.eiir43{
+    font-size: 1.8rem;
+    font-style: italic;
+    text-align: center;
+}
+
+.ii3{
+    font-size: 1.2rem;
+}
+
+.dii3{
+    width: 30rem;
+    padding: 1.2rem;
+    height: 30rem;
+    background-color: white;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%);
+}
+
+.sdi333d{
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+.dii3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2rem;
+    position: absolute;
+    top: 50%;
+    z-index: 1000;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.sdi3{
+    width: 100vw;
+    height: 100vh;
+    z-index: 100000;
+    background-color: rgba(255, 255, 255, 0.397);
+}
+
+.difi4{
+    font-size: 1.2rem;    
+}
+
+.ssd{
+    padding: 1.2rem;
+    cursor: pointer;
+    font-family: "Science Gothic", sans-serif;
+    background-color: white;
+    border: 0.1rem solid #bebebe;
+    font-size: 1.4rem;
+}
+
+.ssd:hover{
+    background-color: #dedede;
+}
